@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Drink</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="project.css">
+    <script src="https://kit.fontawesome.com/61080e8b62.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="d-flex gap-2 justify-content-center mt-5">
+        <input id="input_" class="input_" type="text" placeholder="Search Drink">
+        <button onclick="search_()" class="btn btn-danger ps-4 pe-4 pt-2 pb-2 ">Search</button>
+    </div>
+    <div class="d-flex mt-5 gap-5">
+        <div id="output_" class="d-flex gap-5 flex-wrap ms-5 w-75">
+
+        </div>
+        <div class="cart border me-5 ">
+            <h1 class="text-center mt-1">Total Cart : <span id="total_cart">0</span></h1>
+            <hr>
+            <div id="add_to_cart" class="fs-5 fw-bold">
+                <div class="d-flex justify-content-between ms-5 me-5">
+                    <div class="">SL</div>
+                    <div class="">Image</div>
+                    <div class="">Name</div>
+                </div>
+                <hr>
+            </div>
+
+        </div>
+
+
+    </div>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="project.js"></script>
+</body>
+
+</html>
